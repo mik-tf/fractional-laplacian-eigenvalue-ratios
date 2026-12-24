@@ -1,0 +1,31 @@
+{
+  "title": "Universal Bounds for the Ratio of the First Two Eigenvalues of Restricted Fractional Laplacians",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/fractional-laplacian-eigenvalue-ratios",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>A published universal inequality for the eigenvalues of the restricted fractional Laplacian fails on every bounded open set in dimension one at order 1/2, and on the unit ball in dimensions two and four for ranges of small orders. The results on the ball are proved with certified integer interval arithmetic. A corrected universal bound on the ratio of the first two eigenvalues holds for every real order s &gt; 0 with 2s + n &gt; 2, and nine explicit rational bounds are given for s = 5/2, 3, 4 and n = 2, 3, 4.</p><p>The repository holds the paper, an introduction in words, the figures, the certifier and an independent recheck.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "fractional Laplacian",
+    "universal eigenvalue inequality",
+    "eigenvalue ratio",
+    "poly-Laplacian",
+    "Schrödinger operator",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

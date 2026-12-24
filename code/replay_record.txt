@@ -1,0 +1,3 @@
+-O0 FMA=0 hardware_sqrt=0 output SHA-256 de6fbbe1fd7ef936e95ced2036d65686c7f359907f2a013f6d2e885acd8f8d57
+-O2 FMA=0 hardware_sqrt=0 output SHA-256 de6fbbe1fd7ef936e95ced2036d65686c7f359907f2a013f6d2e885acd8f8d57
+-O0 == -O2, and both equal expected_output.txt

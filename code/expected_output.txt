@@ -1,0 +1,28 @@
+A n=2 0<s<=3/5  Barta lower bound     PROVED cells=11544 min_slope>=1.108699e-05
+A n=2 0<s<=3/5  claim violated on ball PROVED cells=36 min_slope>=2.639150e-03
+    s=3/5   lambda2/lambda1 >= 1.801558   published upper bound <= 1.720001
+    s=1/2   lambda2/lambda1 >= 1.600214   published upper bound <= 1.500000
+    s=1/3   lambda2/lambda1 >= 1.329353   published upper bound <= 1.222223
+    s=1/4   lambda2/lambda1 >= 1.221941   published upper bound <= 1.125000
+    s=1/5   lambda2/lambda1 >= 1.165859   published upper bound <= 1.080001
+    s=1/10  lambda2/lambda1 >= 1.071585   published upper bound <= 1.020001
+    s=1/100 lambda2/lambda1 >= 1.006171   published upper bound <= 1.000201
+A n=4 0<s<=1/3  Barta lower bound     PROVED cells=88999 min_slope>=2.291577e-07
+A n=4 0<s<=1/3  claim violated on ball PROVED cells=112 min_slope>=2.712706e-05
+    s=1/3   lambda2/lambda1 >= 1.234135   published upper bound <= 1.222223
+    s=1/4   lambda2/lambda1 >= 1.169050   published upper bound <= 1.156250
+    s=1/5   lambda2/lambda1 >= 1.132096   published upper bound <= 1.120001
+    s=1/10  lambda2/lambda1 >= 1.062890   published upper bound <= 1.055001
+    s=1/100 lambda2/lambda1 >= 1.006001   published upper bound <= 1.005051
+B s=3 n=2 beta=16/10 E(beta)>=149/100 PROVED cells=2107  lambda2/lambda1 <= 8.550336   classical 19.000000
+B s=3 n=3 beta=18/10 E(beta)>=238/100 PROVED cells=2951  lambda2/lambda1 <= 5.901961   classical 10.333334
+B s=3 n=4 beta=19/10 E(beta)>=350/100 PROVED cells=3124  lambda2/lambda1 <= 4.609023   classical 7.000000
+digest of parts A and B 987e2e48cab5eafc
+D s=8/2 n=2 beta=17/10 E(beta)>=170/100 PROVED cells=2447  lambda2/lambda1 <= 12.072665   classical form 33.000000
+D s=8/2 n=3 beta=18/10 E(beta)>=283/100 PROVED cells=6035  lambda2/lambda1 <= 8.067138   classical form 17.000000
+D s=8/2 n=4 beta=18/10 E(beta)>=434/100 PROVED cells=4690  lambda2/lambda1 <= 6.120328   classical form 11.000000
+D s=5/2 n=2 beta=16/10 E(beta)>=135/100 PROVED cells=4392  lambda2/lambda1 <= 6.787038   classical form 13.500000
+D s=5/2 n=3 beta=18/10 E(beta)>=222/100 PROVED cells=12268  lambda2/lambda1 <= 4.753754   classical form 7.666667
+D s=5/2 n=4 beta=19/10 E(beta)>=332/100 PROVED cells=11960  lambda2/lambda1 <= 3.774255   classical form 5.375000
+C mutated certificates accepted: A and B 0 of 5, D 0 of 6 (must be 0)
+digest 827745e91b09443b  ALL CERTIFIED
