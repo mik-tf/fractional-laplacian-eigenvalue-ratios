@@ -2,7 +2,7 @@
 title: "Universal Bounds for the Ratio of the First Two Eigenvalues of Restricted Fractional Laplacians"
 description: "A published universal inequality for the eigenvalues of the restricted fractional Laplacian fails on the interval in dimension one and on the unit ball in dimensions two and four. A corrected universal bound on the ratio of the first two eigenvalues holds for every real order s with 2s + n > 2."
 author: "Michaël Perreault"
-date: "2026-12-24"
+date: "2026-12-25"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -30,7 +30,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Fractional Laplacian, universal eigenvalue inequality, eigenvalue ratio, poly-Laplacian, Schrödinger operator, interval arithmetic.
 
-*Version 1.0, 2026-12-24. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25619367](https://doi.org/10.5281/zenodo.25619367). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -487,7 +487,7 @@ The counterexamples cover the stated dimensions and orders only. They say nothin
 
 # Code and data {#sec.code .unnumbered}
 
-The interval program is `code/eig_ratio_certifier.c`, and its complete output is `code/expected_output.txt`. The exact recheck is `code/crosscheck_sturm.py`, which needs Python 3 with SymPy. The command `python3 code/run_all.py` compiles the C program with GCC at optimization levels `-O0` and `-O2`, compares both outputs with the committed file byte by byte, checks that the compiled program contains no floating-point arithmetic instructions, and compares the output of the recheck with `code/expected_crosscheck.txt`. It takes under a minute on one processor core and ends with the line `ALL PASS`. The script `code/replay_check.sh` counts the fused multiply-add and square root instructions in both compiled programs; there are none, as recorded in `code/replay_record.txt`. The figures are drawn by the scripts in `figures/`. The code and data are archived at https://github.com/mik-tf/fractional-laplacian-eigenvalue-ratios; the archived DOI is added in version 1.0.1.
+The interval program is `code/eig_ratio_certifier.c`, and its complete output is `code/expected_output.txt`. The exact recheck is `code/crosscheck_sturm.py`, which needs Python 3 with SymPy. The command `python3 code/run_all.py` compiles the C program with GCC at optimization levels `-O0` and `-O2`, compares both outputs with the committed file byte by byte, checks that the compiled program contains no floating-point arithmetic instructions, and compares the output of the recheck with `code/expected_crosscheck.txt`. It takes under a minute on one processor core and ends with the line `ALL PASS`. The script `code/replay_check.sh` counts the fused multiply-add and square root instructions in both compiled programs; there are none, as recorded in `code/replay_record.txt`. The figures are drawn by the scripts in `figures/`. The code and data are archived at https://github.com/mik-tf/fractional-laplacian-eigenvalue-ratios (DOI: 10.5281/zenodo.25619367).
 
 # Use of AI {#sec.ai .unnumbered}
 

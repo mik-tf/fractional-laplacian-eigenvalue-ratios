@@ -2,7 +2,9 @@
 
 Michaël Perreault
 
-Version 1.0, 2026-12-24.
+Version 1.0.1, 2026-12-25.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25619367.svg)](https://doi.org/10.5281/zenodo.25619367)
 
 A published universal inequality for the eigenvalues of the restricted fractional Laplacian fails on every bounded open set in dimension one at order 1/2, and on the unit ball in dimensions two and four for ranges of small orders. A corrected universal bound on the ratio of the first two eigenvalues holds for every real order s > 0 with 2s + n > 2.
 

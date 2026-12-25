@@ -2,7 +2,7 @@
 title: "How Far Apart Can the First Two Tones Be?"
 description: "An introduction, in words, to universal inequalities for the first two eigenvalues of the restricted fractional Laplacian: one published inequality that fails, and a corrected one that holds."
 author: "Michaël Perreault"
-date: "2026-12-24"
+date: "2026-12-25"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -27,7 +27,7 @@ header-includes:
 
 **Keywords.** fractional Laplacian; eigenvalue ratio; universal inequality; interval arithmetic; introductory text.
 
-*Version 1.0, 2026-12-24. CC BY 4.0.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25619367](https://doi.org/10.5281/zenodo.25619367). CC BY 4.0.*
 
 # Two tones of a drum {#sec.drum}
 
